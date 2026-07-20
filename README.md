@@ -122,7 +122,7 @@ El **Manual Técnico** contiene información relacionada con:
 * Configuración técnica.
 * Mantenimiento del sistema.
 
-📄 **[Ver Manual Técnico](./Manuales/Manual%20Técnico.pdf)**
+📄 **[Ver Manual Técnico](ManualTenico-GestionTienda.pdf)**
 
 ---
 
