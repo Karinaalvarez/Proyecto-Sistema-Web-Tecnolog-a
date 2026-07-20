@@ -105,7 +105,7 @@ El **Manual de Usuario** contiene información sobre:
 * Gestión de información.
 * Procedimientos para utilizar el sistema.
 
-📄 **[Ver Manual de Usuario](./Manuales/Manual%20de%20Usuario.pdf)**
+📄 **[Ver Manual de Usuario](Manual de Usuario.pdf)**
 
 ---
 
