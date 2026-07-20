@@ -67,7 +67,7 @@ Ejemplo:
     "DefaultConnection": "Server=localhost;Database=PatitoFeo;Trusted_Connection=True;TrustServerCertificate=True;"
   }
 }
-```
+``` 
 
 > **Nota:** La cadena de conexión puede variar dependiendo de la configuración de SQL Server utilizada.
 
