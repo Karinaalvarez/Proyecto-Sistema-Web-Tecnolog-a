@@ -95,6 +95,11 @@ dotnet restore
 
 Para conocer detalladamente el funcionamiento y la configuración del sistema, consulta los manuales incluidos en este repositorio.
 
+### **Manual Administrador**
+
+El **Manual Administrador** contiene información sobre el panel administrativo donde agrega toda la informacion 
+
+
 ### **Manual de Usuario**
 
 El **Manual de Usuario** contiene información sobre:
